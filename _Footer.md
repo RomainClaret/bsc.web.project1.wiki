@@ -1,1 +1,1 @@
-Dixit by Romain Claret is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. 
+Dixit by Romain Claret, Claudia Gheorghe, and Nils Ryter  is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. 
