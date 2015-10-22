@@ -2,4 +2,6 @@
 
 ![dixit - index](https://cloud.githubusercontent.com/assets/14801336/10659836/311508fe-78a3-11e5-8304-eda5d8cd18d5.jpg)
 
+![dixit - logedin](https://cloud.githubusercontent.com/assets/14801336/10659858/53036c3a-78a3-11e5-9994-7e4d3e052b89.jpg)
+
 
