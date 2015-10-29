@@ -20,8 +20,14 @@
 - Remake of the administration
 
 # Week 42
+- Taking in hand the project [Dixit-Online](https://github.com/PCreations/Dixit-Online)
+- Discussion on the Laravel transition for the project [Dixit-Online](https://github.com/PCreations/Dixit-Online)
+- In the wiki, write down the rules of the game.
+- General update of the wiki.
 
 # Week 43
+- Still taking in head the project [Dixit-Online](https://github.com/PCreations/Dixit-Online)
+- Finished the mockup
 
 # Week 44
 - Working on the database.
