@@ -24,6 +24,8 @@
 # Week 43
 
 # Week 44
+- Working on the database.
+- Restructuration of the project due to copyright infringement! Now it's private!
 
 # Week 45
 
